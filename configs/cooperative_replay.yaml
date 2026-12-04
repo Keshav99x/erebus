@@ -1,0 +1,18 @@
+# Frozen engineering contract v1: 2D image-plane replay, not real robot views.
+schema_version: 1
+dataset: data/processed/underwater_v1
+model: artifacts/train/baseline-n-pilot/yolo/weights/best.pt
+scenes: 30
+seed: 20261204
+split: val
+imgsz: 320
+predict_conf: 0.05
+predict_iou: 0.7
+report_conf: 0.25
+fusion_iou: 0.5
+match_iou: 0.5
+min_visible_fraction: 0.5
+views:
+  - [0.0, 0.0, 0.6, 1.0]
+  - [0.2, 0.0, 0.8, 1.0]
+  - [0.4, 0.0, 1.0, 1.0]

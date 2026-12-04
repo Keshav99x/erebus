@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "erebus"
+version = "0.1.0"
+description = "Communication-efficient cooperative perception research workflows"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{name = "Keshav99x"}]
+dynamic = ["dependencies"]
+
+[project.optional-dependencies]
+dev = ["pytest==7.4.4"]
+
+[project.scripts]
+erebus = "erebus.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["erebus", "erebus.*"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}

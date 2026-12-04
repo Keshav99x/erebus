@@ -1,0 +1,10 @@
+# Validated core environment. Use platform/CUDA-compatible Torch wheel sources.
+# See docs/USAGE.md and README.md before installing on another platform.
+ultralytics==8.4.104
+torch==2.13.0
+torchvision==0.28.0
+numpy==1.26.4
+opencv-python==4.11.0.86
+PyYAML==6.0.1
+Pillow==10.2.0
+scipy==1.11.4

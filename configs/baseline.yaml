@@ -1,0 +1,20 @@
+# Initial reproducible pilot, not the original 75-epoch Kaggle experiment.
+model: UnSwarm/dataset/yolov8n.pt
+data: data/processed/underwater_v1/dataset.yaml
+device: auto
+epochs: 10
+imgsz: 320
+batch: 16
+workers: 2
+seed: 42
+deterministic: true
+optimizer: AdamW
+lr0: 0.001
+weight_decay: 0.0005
+patience: 10
+close_mosaic: 3
+cache: false
+amp: false
+plots: true
+save: true
+val: true

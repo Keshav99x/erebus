@@ -1,0 +1,9 @@
+# Frozen v2 engineering comparison; same v1 observations/fusion/evaluator.
+schema_version: 1
+split: val
+budgets: [0, 64, 128, 256, 512, 2048]
+methods: [random, confidence, selective]
+random_seeds: [11, 23, 42, 77, 101]
+diversity_weight: 0.5
+# Finite policies use the originating replay's report_conf (0.25).
+# This avoids credit for merely discarding records unused by fixed counts.

@@ -1,0 +1,9 @@
+schema_version: 1
+split: val
+profiles:
+  - {name: ideal, loss_probability: 0, delay_min_ms: 0, delay_max_ms: 0, deadline_ms: 100, seeds: [11]}
+  - {name: loss, loss_probability: 0.25, delay_min_ms: 0, delay_max_ms: 0, deadline_ms: 100, seeds: [11, 23, 42, 77, 101]}
+  - {name: delay, loss_probability: 0, delay_min_ms: 0, delay_max_ms: 200, deadline_ms: 100, seeds: [11, 23, 42, 77, 101]}
+  - {name: combined, loss_probability: 0.25, delay_min_ms: 0, delay_max_ms: 200, deadline_ms: 100, seeds: [11, 23, 42, 77, 101]}
+  - {name: total-loss, loss_probability: 1, delay_min_ms: 0, delay_max_ms: 0, deadline_ms: 100, seeds: [11]}
+  - {name: always-late, loss_probability: 0, delay_min_ms: 101, delay_max_ms: 101, deadline_ms: 100, seeds: [11]}
